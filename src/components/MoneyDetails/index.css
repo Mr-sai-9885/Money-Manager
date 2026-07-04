@@ -1,0 +1,65 @@
+.MoneyDetails {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+.item {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2%;
+  color: #1e293b;
+  width: 30%;
+  height: 100%;
+  border-radius: 10px;
+  font-family: Roboto;
+}
+.balance {
+  background-color: #ecfccb;
+}
+.income {
+  background-color: #cffafe;
+}
+.expense {
+  background-color: #ede9fe;
+}
+.img {
+  height: 30px;
+  width: 30px;
+}
+.img-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 50px;
+  width: 50px;
+  border-radius: 100%;
+  padding: 10px;
+  margin-right: 25px;
+}
+.img-balance {
+  background-color: #84cc16;
+}
+.img-income {
+  background-color: #06b6d4;
+}
+.img-expense {
+  background-color: #7c3aed;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+}
+.money-name {
+  font-size: 15px;
+  margin: 0px;
+}
+.rs {
+  font-size: 20px;
+  margin: 0px;
+}
